@@ -1,0 +1,67 @@
+[
+  {
+    "name": "Ethereum",
+    "rpc": "https://eth.llamarpc.com",
+    "chainId": 1,
+    "symbol": "ETH",
+    "export": "https://etherscan.io",
+    "decimals": 18,
+    "icon": "eth",
+    "coins": [
+      {
+        "symbol": "USDT",
+        "chain": 1,
+        "decimals": 6,
+        "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "name": "Tether USD",
+        "icon": "usdt"
+      },
+      {
+        "symbol": "USDC",
+        "chain": 1,
+        "decimals": 6,
+        "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "name": "USD Coin",
+        "icon": "usdc"
+      }
+    ]
+  },
+  {
+    "name": "Binance Smart Chain",
+    "rpc": "https://bsc.llamarpc.com",
+    "chainId": 56,
+    "symbol": "BNB",
+    "export": "https://bscscan.com",
+    "decimals": 18,
+    "icon": "bsc",
+    "coins": [
+      {
+        "symbol": "BUSD",
+        "chain": 56,
+        "decimals": 18,
+        "address": "0xe9e7cea3dedca5984780bafc599bd69add087d56",
+        "name": "Binance USD",
+        "icon": "bsc"
+      }
+    ]
+  },
+  {
+    "name": "Polygon",
+    "rpc": "https://polygon-rpc.com",
+    "chainId": 137,
+    "symbol": "MATIC",
+    "export": "https://polygonscan.com",
+    "decimals": 18,
+    "icon": "polygon",
+    "coins":[
+      {
+        "symbol": "USDT",
+        "chain": 137,
+        "decimals": 6,
+        "address": "0xc2132d05d31c914a87c6611c10748aeb04b58e8f",
+        "name": "Tether USD",
+        "icon": "usdt"
+      }
+    ]
+  }
+]
